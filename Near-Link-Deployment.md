@@ -1,6 +1,6 @@
 ### 1. Deploy near-dns smart contract
 
-npm run dev:deploy:contract
+`npm run dev:deploy:contract`
 
 `near dev-deploy`
 `...............`
