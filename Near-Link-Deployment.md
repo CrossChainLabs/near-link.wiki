@@ -21,8 +21,10 @@
 
 ### 5. Update near-link .env file
 
-```NEAR_LINK_NAME_SERVER = <coredns_instance_ip>:1053```
-```NEAR_LINK_PORT = 3000```
+```
+NEAR_LINK_NAME_SERVER = <coredns_instance_ip>:1053
+NEAR_LINK_PORT = 3000
+```
 
 ### 6. Run near-link
 
