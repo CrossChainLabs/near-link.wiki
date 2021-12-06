@@ -2,8 +2,8 @@
 
 npm run dev:deploy:contract
 
-`> near-dns@0.1.0 dev:deploy:contract`
-`> near dev-deploy`
+`near-dns@0.1.0 dev:deploy:contract`
+`near dev-deploy`
 
 `Starting deployment. Account id: dev-1636400061147-63712306513878, node: https://rpc.testnet.near.org, helper: https://helper.testnet.near.org, file: ./out/main.wasm`
 `Transaction Id 5kSXnG53rjBBDUb5LUJeKf5HnZWvHfk5q7xdGXHomJtS`
